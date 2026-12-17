@@ -421,20 +421,20 @@ h1, h2, h3, h4, .font-display {
 }
 
 .btn-dark {
-  background: var(--cobalt-900);
+  background: var(--cobalt-600);
   color: #FFFFFF;
-  box-shadow: 0 8px 22px rgba(7, 29, 71, 0.22);
+  box-shadow: 0 8px 22px rgba(0, 74, 173, 0.24);
 }
 
 .btn-dark:hover {
-  background: var(--cobalt-800);
+  background: var(--cobalt-700);
   transform: translateY(-2px);
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-cobalt);
 }
 
 [data-theme="dark"] .btn-dark {
   background: #FFFFFF;
-  color: var(--cobalt-900);
+  color: var(--cobalt-600);
 }
 
 [data-theme="dark"] .btn-dark:hover {
@@ -1852,7 +1852,7 @@ h1, h2, h3, h4, .font-display {
 }
 
 .plan-pill-elite {
-  background: var(--cobalt-900);
+  background: var(--cobalt-600);
   color: #FFFFFF;
 }
 
@@ -1867,7 +1867,7 @@ h1, h2, h3, h4, .font-display {
 }
 
 [data-theme="dark"] .plan-pill-elite {
-  background: rgba(255, 255, 255, 0.14);
+  background: var(--cobalt-600);
   color: #FFFFFF;
 }
 
