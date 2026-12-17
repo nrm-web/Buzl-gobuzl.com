@@ -1,0 +1,27 @@
+# Agentic / AI workspace files & artifacts
+.gemini/
+.antigravity/
+.agent/
+.agents/
+.claude/
+.cursor/
+.codex/
+.mcp.json
+AGENTS.md
+CLAUDE.md
+artifacts/
+browser_sandbox/
+browser_evidence/
+scratch/
+*.log
+*.tmp
+
+# Reference-only files not used by the live site
+logo.png
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

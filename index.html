@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buzl — Automate Your Google Presence with AI</title>
+  <meta name="description" content="Buzl's AI agent manages your Google Business Profile — collecting reviews, publishing posts, tracking keywords, and optimising your local SEO — all on autopilot." />
+  <meta property="og:title" content="Buzl — Automate Your Google Presence with AI" />
+  <meta property="og:description" content="Buzl's AI agent manages your Google Business Profile — collecting reviews, publishing posts, tracking keywords, and optimising your local SEO — all on autopilot." />
+  <meta name="twitter:title" content="Buzl — Automate Your Google Presence with AI" />
+
+  <link rel="icon" type="image/svg+xml" href="./assets/buzl-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- =====================================================================
+       NAVIGATION
+       ===================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="nav-logo" aria-label="Buzl home">
+        <svg class="brand-lockup" viewBox="0 0 92 38" fill="none" aria-hidden="true">
+          <!-- Blue & White Brand Emblem with crisp negative-space gaps matching reference -->
+          <circle cx="19" cy="19" r="18" fill="#004AAD"/>
+          <path d="M 28.7 29.8 A 14.5 14.5 0 1 0 24.2 32.5 C 24.4 27.0 22.8 23.2 18.8 23.2" stroke="#FFFFFF" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 6.5 25.5 C 9.4 20.6 15.6 20.8 17.3 25.2 C 18.0 27.0 18.0 28.7 17.1 29.2 C 15.6 29.9 13.4 29.1 13.6 27.0 C 13.8 25.6 14.7 24.6 15.8 24.1" stroke="#FFFFFF" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 21.6 23.6 C 24.2 20.8 29.0 21.2 31.3 25.6" stroke="#FFFFFF" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="12.3" cy="17.5" r="2.1" stroke="#FFFFFF" stroke-width="1.45"/>
+          <circle cx="19.0" cy="19.1" r="1.95" stroke="#FFFFFF" stroke-width="1.45"/>
+          <circle cx="25.7" cy="17.5" r="2.1" stroke="#FFFFFF" stroke-width="1.45"/>
+          <!-- Crisp 'buzl' wordmark preserving exact letterforms & tight spacing -->
+          <path d="M 41.2 9.0 V 29.0" stroke="currentColor" stroke-width="2.15" stroke-linecap="butt"/>
+          <circle cx="46.9" cy="22.4" r="5.5" stroke="currentColor" stroke-width="2.1"/>
+          <path d="M 56.6 15.8 V 22.4 A 5.5 5.5 0 0 0 67.6 22.4 V 15.8 M 67.6 22.4 V 29.0" stroke="currentColor" stroke-width="2.15" stroke-linecap="butt"/>
+          <path d="M 71.4 16.9 H 81.2 L 71.8 27.9 H 81.6" stroke="currentColor" stroke-width="2.15" stroke-linecap="butt" stroke-linejoin="miter"/>
+          <path d="M 85.0 9.0 V 25.1 Q 85.0 27.9 87.8 27.9 H 91.0" stroke="currentColor" stroke-width="2.15" stroke-linecap="butt"/>
+        </svg>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#who">Who Uses Buzl</a></li>
+        <li><a href="#agency">For Agencies</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="./blog/">Blog</a></li>
+        <li><a href="./resources/">Resources</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+
+        <a href="https://play.google.com/store/apps/details?id=com.gobuzl.localseo" target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta-desktop" aria-label="Download Buzl on Google Play Store">
+          Start Free Trial
+        </a>
+
+        <button type="button" class="nav-hamburger" id="nav-hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-mobile">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Responsive Mobile Drawer -->
+    <div class="nav-mobile" id="nav-mobile">
+      <a href="#">Home</a>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#who">Who Uses Buzl</a>
+      <a href="#agency">For Agencies</a>
+      <a href="#faq">FAQ</a>
+      <a href="./blog/">Blog</a>
+      <a href="./resources/">Resources</a>
+      <a href="https://play.google.com/store/apps/details?id=com.gobuzl.localseo" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+        Start Free Trial
+      </a>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         1. HERO SECTION
+         =================================================================== -->
+    <section class="hero" aria-label="Hero section">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="hero-brand-name">Buzl Digital Solutions</div>
+          <span class="eyebrow hero-eyebrow">AI-Powered Google &amp; AI Search Automation</span>
+          <h1>
+            Automate Your Google &amp; AI Presence.
+            <span class="hero-highlight">Get More <span style="white-space: nowrap;">Walk-ins!</span></span>
+          </h1>
+          <div class="hero-copy">
+            <p>
+              Buzl's AI agent manages your entire Google Business Profile — collecting reviews, publishing posts, tracking keywords, and optimising your local SEO — all on autopilot.
+            </p>
+            <p>
+              A fully optimised GBP also gets your business listed in AI search results like ChatGPT, Gemini, and Perplexity, bringing you more walk-ins without any ad spend.
+            </p>
+            <p class="hero-note">No SEO expertise needed.</p>
+          </div>
+
+          <div class="hero-actions">
+            <a href="https://play.google.com/store/apps/details?id=com.gobuzl.localseo" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Start Free Trial — 7 Days Free
+            </a>
+            <a href="#how" class="btn btn-outline">
+              See How It Works
+            </a>
+          </div>
+
+          <div class="hero-platforms">
+            <span class="platform-label">Manage everything on single App · Available on</span>
+            <div class="platform-pills">
+              <a href="https://play.google.com/store/apps/details?id=com.gobuzl.localseo" target="_blank" rel="noopener noreferrer" class="platform-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-.83.67-1.5 1.5-1.5.31 0 .61.1.86.28l14.1 8.5c.69.42.91 1.32.49 2.01-.12.2-.29.37-.49.49l-14.1 8.5c-.69.42-1.59.2-2.01-.49-.18-.29-.25-.63-.25-.79z"/></svg>
+                Android
+              </a>
+              <button type="button" class="platform-pill js-appstore-trigger">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.83 1.14-1.99 1.01-3.15-.98.04-2.17.65-2.87 1.48-.62.72-1.17 1.9-1.02 3.03 1.1.08 2.2-.53 2.88-1.36z"/></svg>
+                Available on the App Store
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase" aria-label="Buzl AI automation overview">
+          <div class="showcase-topbar">
+            <div class="showcase-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="showcase-badge">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              AI Agent · GBP Autopilot
+            </span>
+          </div>
+
+          <div class="hero-card">
+            <div class="hero-card-title">How Buzl Works</div>
+            <ol class="hero-steps-list">
+              <li><span class="step-num-pill">1</span><span>Sign up with phone number</span></li>
+              <li><span class="step-num-pill">2</span><span>Link your Google Business Profile</span></li>
+              <li><span class="step-num-pill">3</span><span>AI asks questions via WhatsApp</span></li>
+              <li><span class="step-num-pill">4</span><span>AI understands profile &amp; starts optimisation</span></li>
+            </ol>
+          </div>
+
+          <div class="hero-card hero-card-accent">
+            <div class="hero-card-title">What Buzl Does For You</div>
+            <ul class="hero-checklist">
+              <li><span class="hero-chk-badge">✓</span><span>AI Review Collection via QR / Link</span></li>
+              <li><span class="hero-chk-badge">✓</span><span>Auto-publish AI review replies 24/7</span></li>
+              <li><span class="hero-chk-badge">✓</span><span>Google Business Profile Optimisation</span></li>
+              <li><span class="hero-chk-badge">✓</span><span>GBP Posts Management</span></li>
+              <li><span class="hero-chk-badge">✓</span><span>Keyword Analysis &amp; Competitor Analysis</span></li>
+              <li><span class="hero-chk-badge">✓</span><span>Monthly performance stats</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         2. STATS STRIP
+         =================================================================== -->
+    <section class="stats-strip" aria-label="Agency experience stats">
+      <div class="container">
+        <p class="stats-eyebrow">Powered by our agency experience</p>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-value" data-count-to="100" data-count-suffix="+">100+</div>
+            <div class="stat-label">Businesses Served</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-count-to="300" data-count-suffix="+">300+</div>
+            <div class="stat-label">Locations Optimised</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-count-to="10000" data-count-suffix="+">10,000+</div>
+            <div class="stat-label">Keywords Tracked</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-count-to="9000" data-count-suffix="+">9,000+</div>
+            <div class="stat-label">Reviews Replied</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-count-to="13000" data-count-suffix="+">13,000+</div>
+            <div class="stat-label">GBP Posts Published</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-count-decimal="5.0" data-count-prefix="⭐ ">⭐ 5.0</div>
+            <div class="stat-label">Google Rating</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. HOW BUZL WORKS
+         =================================================================== -->
+    <section id="how" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow-pill">Simple Setup</span>
+          <h2>Up and Running in Minutes</h2>
+          <p>Sign up, link your Google Business Profile, and let Buzl's AI agent take over. No technical knowledge required.</p>
+        </div>
+
+        <div class="how-steps reveal">
+          <article class="how-step-card">
+            <div class="how-step-num">1</div>
+            <h3>Sign Up</h3>
+            <p>Download the Buzl app on Android and sign up with your phone number — no passwords needed.</p>
+          </article>
+          <article class="how-step-card">
+            <div class="how-step-num">2</div>
+            <h3>Link Your GBP</h3>
+            <p>Connect your Google Business Profile and add your website URL if you have one.</p>
+          </article>
+          <article class="how-step-card">
+            <div class="how-step-num">3</div>
+            <h3>AI Asks Questions</h3>
+            <p>Buzl's AI agent reaches out on WhatsApp to understand your business, services, and customers.</p>
+          </article>
+          <article class="how-step-card">
+            <div class="how-step-num">4</div>
+            <h3>AI understands Profile</h3>
+            <p>Buzl generates keywords, analyses competitors, and begins optimising your GBP immediately.</p>
+          </article>
+          <article class="how-step-card">
+            <div class="how-step-num">5</div>
+            <h3>Automation Begins</h3>
+            <p>Reviews get replied to, posts go live, and your rankings start climbing — all on autopilot.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. FEATURES SHOWCASE
+         =================================================================== -->
+    <section id="features" class="section features-section">
+      <div class="container">
+        <!-- Feature 1 -->
+        <div class="feature-strip reveal">
+          <div class="feature-copy">
+            <span class="eyebrow">Collect More Reviews</span>
+            <h3>AI Review Collect Tool</h3>
+            <p>Your customers simply choose their experience — Buzl's AI generates a personalised, keyword-rich review for them to post in seconds. More reviews, zero effort on your part.</p>
+            <ul class="feature-bullets">
+              <li><span class="chk-circle">✓</span><span>Share a link or QR code with your customers</span></li>
+              <li><span class="chk-circle">✓</span><span>Customers select their experience from simple options</span></li>
+              <li><span class="chk-circle">✓</span><span>AI generates a tailored, authentic review instantly</span></li>
+              <li><span class="chk-circle">✓</span><span>Available to all plans — even the free one</span></li>
+            </ul>
+          </div>
+          <div class="feature-visual">
+            <div class="mockup-frame">
+              <div class="mockup-kicker">Customer Experience</div>
+              <div class="mockup-title">How was your visit?</div>
+              <div class="review-pills" role="group" aria-label="Select customer experience">
+                <button type="button" class="exp-pill active" data-exp="Great service" aria-pressed="true">Great service</button>
+                <button type="button" class="exp-pill" data-exp="Friendly staff" aria-pressed="false">Friendly staff</button>
+                <button type="button" class="exp-pill" data-exp="Fast delivery" aria-pressed="false">Fast delivery</button>
+                <button type="button" class="exp-pill" data-exp="Good value" aria-pressed="false">Good value</button>
+                <button type="button" class="exp-pill" data-exp="Clean space" aria-pressed="false">Clean space</button>
+              </div>
+              <div class="review-output-box">
+                <div class="stars-row" aria-label="5 stars">★★★★★</div>
+                <p class="review-quote-text" id="review-quote-preview">"Really impressed with the great service and the warm, friendly atmosphere. The team went above and beyond to make sure everything was perfect. Highly recommend to anyone looking for a reliable, quality experience!"</p>
+                <div class="review-output-foot">
+                  <span>✓ AI-generated · Ready to post</span>
+                  <button type="button" class="copy-mini-btn" id="copy-review-btn">Copy</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-strip reverse reveal">
+          <div class="feature-copy">
+            <span class="eyebrow">Never Miss a Review</span>
+            <h3>Auto-Publish Review Replies</h3>
+            <p>Buzl monitors your Google Business Profile 24/7 and publishes AI-generated replies to every new review — using your brand tone and the right local keywords to boost your ranking.</p>
+            <ul class="feature-bullets">
+              <li><span class="chk-circle">✓</span><span>AI replies published automatically within minutes</span></li>
+              <li><span class="chk-circle">✓</span><span>Keyword-rich responses that help your local ranking</span></li>
+              <li><span class="chk-circle">✓</span><span>Consistent brand tone across all replies</span></li>
+              <li><span class="chk-circle">✓</span><span>Available from the Review Management Tool plan</span></li>
+            </ul>
+          </div>
+          <div class="feature-visual">
+            <div class="mockup-frame">
+              <div class="mockup-kicker">Recent Reviews</div>
+              <div class="customer-review-box">
+                <div class="stars-row" aria-label="5 stars">★★★★★</div>
+                <p>"Best salon in Whitefield! The staff is so professional and the results are amazing every single time."</p>
+                <div class="reviewer-meta">— Sneha R. · 1 hour ago</div>
+              </div>
+              <div class="ai-reply-box">
+                <div class="ai-reply-label"><span class="live-beacon" aria-hidden="true"></span>BUZL AI REPLY — AUTO-PUBLISHED</div>
+                <p>"Thank you so much, Sneha! We're thrilled you had a great experience at our Whitefield salon. Our team works hard to deliver professional results every visit. We look forward to seeing you again soon! 😊"</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-strip reveal">
+          <div class="feature-copy">
+            <span class="eyebrow">Rank Higher</span>
+            <h3>Keyword &amp; Competitor Analysis</h3>
+            <p>Buzl's AI identifies the exact keywords your local customers are searching for, analyses what your competitors rank for, and bakes those keywords into every review reply and GBP post it publishes.</p>
+            <ul class="feature-bullets">
+              <li><span class="chk-circle">✓</span><span>Automated local keyword discovery for your business</span></li>
+              <li><span class="chk-circle">✓</span><span>Competitor analysis to find ranking opportunities</span></li>
+              <li><span class="chk-circle">✓</span><span>Keywords woven into reviews and posts automatically</span></li>
+              <li><span class="chk-circle">✓</span><span>In-app view on AI Local SEO plan · Detailed report on Fully Managed</span></li>
+            </ul>
+          </div>
+          <div class="feature-visual">
+            <div class="mockup-frame mockup-frame-cobalt">
+              <div class="mockup-kicker">Top Keywords for Your Business</div>
+              <div class="keyword-list">
+                <div class="keyword-row" style="--rank-pct: 92%;">
+                  <span class="keyword-name">best salon whitefield bangalore</span>
+                  <span class="rank-badge rank-top">#3</span>
+                </div>
+                <div class="keyword-row" style="--rank-pct: 82%;">
+                  <span class="keyword-name">hair spa near me whitefield</span>
+                  <span class="rank-badge rank-mid">#5</span>
+                </div>
+                <div class="keyword-row" style="--rank-pct: 64%;">
+                  <span class="keyword-name">bridal makeup whitefield</span>
+                  <span class="rank-badge rank-warm">#9</span>
+                </div>
+                <div class="keyword-row" style="--rank-pct: 74%;">
+                  <span class="keyword-name">hair colour salon bangalore</span>
+                  <span class="rank-badge rank-mid">#7</span>
+                </div>
+                <div class="keyword-row" style="--rank-pct: 88%;">
+                  <span class="keyword-name">nail art studio whitefield</span>
+                  <span class="rank-badge rank-top">#4</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-strip reverse reveal">
+          <div class="feature-copy">
+            <span class="eyebrow">Stay Active on Google</span>
+            <h3>Keywords rich GBP Posts</h3>
+            <p>An active Google Business Profile ranks higher. Buzl automatically creates and keep keyword-optimised posts to your profile every month — You just need to review and publish them.</p>
+            <ul class="feature-bullets">
+              <li><span class="chk-circle">✓</span><span>AI analyses keywords and chooses the topic</span></li>
+              <li><span class="chk-circle">✓</span><span>AI writes keyword-rich content for that topic tailored to your business</span></li>
+              <li><span class="chk-circle">✓</span><span>Posts designed to drive profile views and calls</span></li>
+              <li><span class="chk-circle">✓</span><span>By one tap, you can review and publish the posts in your Google Profile</span></li>
+            </ul>
+          </div>
+          <div class="feature-visual">
+            <div class="mockup-frame mockup-frame-cobalt">
+              <div class="mockup-kicker">This Month's GBP Posts</div>
+              <div class="gbp-posts-list">
+                <div class="gbp-post-card">
+                  <span class="gbp-post-status pub">✓ Published — Jun 3</span>
+                  <p>"Looking for the best hair colour service in Whitefield? Visit us this week and get a complimentary hair spa with every colour treatment. Book your slot now!"</p>
+                </div>
+                <div class="gbp-post-card">
+                  <span class="gbp-post-status pub">✓ Published — Jun 10</span>
+                  <p>"Bridal season is here! Our expert team in Whitefield specialises in bridal makeup and hair styling. Early bookings filling fast — contact us today."</p>
+                </div>
+                <div class="gbp-post-card scheduled">
+                  <span class="gbp-post-status sched">⏳ Scheduled — Jun 17</span>
+                  <p>"Weekend special at our Whitefield salon…</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. AI SEO SECTION
+         =================================================================== -->
+    <section id="ai-seo" class="section ai-seo-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Local SEO = AI SEO</span>
+          <h2>Buzl GBP Optimization helps you Rank Higher and Appear in AI search results.</h2>
+          <p>When your Google Business Profile is fully optimised, it doesn't just help you rank higher on Google Maps — it also feeds accurate, rich business data into AI search engines like ChatGPT, Gemini, and Perplexity. The tasks are the same. The reach is multiplied.</p>
+        </div>
+
+        <div class="ai-cards-grid reveal">
+          <article class="ai-card">
+            <div class="ai-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+            </div>
+            <h3>Google Maps &amp; Search</h3>
+            <p>A well-maintained GBP with consistent NAP data, frequent posts, and strong reviews ranks higher in the local 3-pack — putting your business in front of customers at the exact moment they search.</p>
+          </article>
+
+          <article class="ai-card highlight">
+            <div class="ai-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/><line x1="8" y1="16" x2="8" y2="16"/><line x1="16" y1="16" x2="16" y2="16"/></svg>
+            </div>
+            <h3>AI Search Engines</h3>
+            <p>ChatGPT, Gemini, and Perplexity pull local business recommendations from Google data. When your GBP is fully optimised, AI tools recommend your business to users asking "best salon near me" or "top clinic in Whitefield."</p>
+          </article>
+
+          <article class="ai-card">
+            <div class="ai-card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3>One Strategy, Double Reach</h3>
+            <p>Local SEO and AI SEO are not separate tasks — they're the same foundation. Buzl handles reviews, posts, keywords, citations, and GBP optimisation. That single effort gets you found on both Google and AI search simultaneously.</p>
+          </article>
+        </div>
+
+        <div class="ai-visibility-bar reveal">
+          <div class="ai-vis-content">
+            <div class="ai-vis-title">What Buzl Automates For AI Visibility</div>
+            <ul class="ai-vis-grid">
+              <li><span>✅</span><span>GBP profile completeness</span></li>
+              <li><span>✅</span><span>Keyword-rich review replies</span></li>
+              <li><span>✅</span><span>Regular GBP posts</span></li>
+              <li><span>✅</span><span>Keyword &amp; Competitor Analysis</span></li>
+              <li><span>✅</span><span>Enable collecting reviews quickly</span></li>
+              <li><span>✅</span><span>Monthly Performance Tracking</span></li>
+            </ul>
+          </div>
+          <a href="https://play.google.com/store/apps/details?id=com.gobuzl.localseo" target="_blank" rel="noopener noreferrer" class="btn btn-white">
+            Get Listed on AI Search →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. WHO USES BUZL
+         =================================================================== -->
+    <section id="who" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow-pill">Built For You</span>
+          <h2>Who Uses Buzl?</h2>
+        </div>
+
+        <div class="cards-3-grid reveal">
+          <article class="persona-card">
+            <div class="icon-tile" aria-hidden="true">
+              <!-- Storefront icon (replacing accidental GitHub icon) -->
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3>Local Business Owners</h3>
+            <p>You run a salon, clinic, restaurant, or shop. You don't have time to learn SEO. Buzl handles your entire Google presence — so you can focus on your customers.</p>
+            <a href="https://play.google.com/store/apps/details?id=com.gobuzl.localseo" target="_blank" rel="noopener noreferrer" class="card-link">Start Free Trial →</a>
+          </article>
+
+          <article class="persona-card">
+            <div class="icon-tile" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+            </div>
+            <h3>Social Media Managers</h3>
+            <p>You already handle social media for clients. Add local SEO to your service offerings without hiring a specialist. Buzl does the heavy lifting — you take the credit.</p>
+            <a href="https://api.whatsapp.com/send/?phone=918310755474&text=Hi+Buzl!+I%27m+a+social+media+manager+and+want+to+know+more" target="_blank" rel="noopener noreferrer" class="card-link">Contact Buzl →</a>
+          </article>
+
+          <article class="persona-card">
+            <div class="icon-tile" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <h3>Digital Marketing Agencies / Freelancers</h3>
+            <p>Improve your productivity. Let Buzl's AI agent handle local SEO execution while you focus on strategy and client relationships.</p>
+            <a href="https://api.whatsapp.com/send/?phone=918310755474&text=Hi+Buzl!+I%27m+a+digital+marketing+professional+and+want+to+know+more" target="_blank" rel="noopener noreferrer" class="card-link">Contact Buzl →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. PRICING PLANS (Aligned Summary Cards + Complete 20-Row Comparison)
+         =================================================================== -->
+    <section id="pricing" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow-pill">Simple &amp; Transparent Pricing</span>
+          <h2>Plans That Grow With You</h2>
+          <p>Start free. Upgrade as you grow. No lock-in, no surprises.</p>
+        </div>
+
+        <div class="billing-toggle-wrap reveal">
+          <span class="billing-switch-label active" id="lbl-quarterly">Quarterly</span>
+          <button type="button" class="switch-track" id="billing-switch" role="switch" aria-checked="false" aria-label="Toggle yearly pricing">
+            <span class="switch-thumb" style="display:block;"></span>
+          </button>
+          <span class="billing-switch-label" id="lbl-yearly">Yearly</span>
+          <span class="save-badge">Save up to 44%</span>
+        </div>
+
+        <!-- Clean Aligned 4 Plan Cards -->
+        <div class="pricing-grid reveal">
+          <!-- Free -->
+          <article class="pricing-card">
+            <div class="pricing-card-head">
+              <span class="plan-pill plan-pill-free">Free</span>
+              <h3>AI Quick Review Collection</h3>
+              <div class="price-row">
+                <span class="price-main" data-q-price="Free" data-y-price="Free">Free</span>
+                <span class="price-period" data-q-period="/ ₹ 0" data-y-period="/ ₹ 0">/ ₹ 0</span>
+              </div>
+            </div>
+            <div class="pricing-feat-label">Included features</div>
+            <ul class="pricing-card-list">
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>GBP performance dashboard</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>AI Review Collect Tool</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Manual publish review replies</span></span></li>
+            </ul>
+            <div class="pricing-more-note">See full 20-feature comparison below ↓</div>
+            <a href="https://play.google.com/store/apps/details?id=com.gobuzl.localseo" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Start 7-Day Free Trial ↗
+            </a>
+          </article>
+
+          <!-- Basic -->
+          <article class="pricing-card">
+            <div class="pricing-card-head">
+              <span class="plan-pill plan-pill-basic">Basic</span>
+              <h3>Review Management</h3>
+              <div class="price-row">
+                <span class="price-main" data-q-price="₹ 299" data-y-price="₹ 990">₹ 299</span>
+                <span class="price-period" data-q-period="/ 3 months + GST" data-y-period="/ year + GST">/ 3 months + GST</span>
+              </div>
+            </div>
+            <div class="pricing-feat-label">Included features</div>
+            <ul class="pricing-card-list">
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>GBP performance dashboard</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>AI Review Collect Tool</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Manual publish review replies</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Auto-publish review replies</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Review summary</span></span></li>
+            </ul>
+            <div class="pricing-more-note">See full 20-feature comparison below ↓</div>
+            <a href="https://play.google.com/store/apps/details?id=com.gobuzl.localseo" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Start 7-Day Free Trial ↗
+            </a>
+          </article>
+
+          <!-- AI Local SEO Pro -->
+          <article class="pricing-card featured">
+            <div class="pricing-card-head">
+              <span class="plan-pill plan-pill-pro">7 Days Free Trial</span>
+              <h3>AI Local SEO Pro</h3>
+              <div class="price-row">
+                <span class="price-main" data-q-price="₹ 4,500" data-y-price="₹ 10,000">₹ 4,500</span>
+                <span class="price-period" data-q-period="/ 3 months + GST" data-y-period="/ year + GST">/ 3 months + GST</span>
+              </div>
+            </div>
+            <div class="pricing-feat-label">Included features</div>
+            <ul class="pricing-card-list">
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>GBP performance dashboard</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>AI Review Collect Tool</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Manual publish review replies</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Auto-publish review replies</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Review summary</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Photos management</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>4 GBP posts/month</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>GBP optimisation</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Competitor analysis</span></span><span class="pc-feat-tag inapp">In app</span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Keyword analysis</span></span><span class="pc-feat-tag inapp">In app</span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Monthly Performance</span></span><span class="pc-feat-tag inapp">In app</span></li>
+            </ul>
+            <a href="https://play.google.com/store/apps/details?id=com.gobuzl.localseo" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Start 7-Day Free Trial ↗
+            </a>
+          </article>
+
+          <!-- AI Local SEO Elite -->
+          <article class="pricing-card">
+            <div class="pricing-card-head">
+              <span class="plan-pill plan-pill-elite">Fully Managed</span>
+              <h3>AI Local SEO Elite</h3>
+              <div class="price-row">
+                <span class="price-main" data-q-price="₹ 8,400" data-y-price="₹ 28,000">₹ 8,400</span>
+                <span class="price-period" data-q-period="/ 3 months + GST" data-y-period="/ year + GST">/ 3 months + GST</span>
+              </div>
+            </div>
+            <div class="pricing-feat-label">Everything + full service</div>
+            <ul class="pricing-card-list">
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>All AI Local SEO Pro features</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Competitor analysis</span></span><span class="pc-feat-tag report">Report</span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Keyword analysis</span></span><span class="pc-feat-tag report">Report</span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Monthly Performance</span></span><span class="pc-feat-tag report">Report</span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Product management</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>4 citations creation/month</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Indexing of citations</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>NAP Consistency</span></span><span class="pc-feat-tag report">Report</span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>1 blog post on Medium</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Handling GBP Verification Issues</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Handling GBP Post Rejections</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Handling GBP Suspensions</span></span></li>
+              <li><span class="feat-item-left"><span class="feat-chk">✓</span><span>Group Based WhatsApp Support 9 AM–9 PM</span></span></li>
+            </ul>
+            <a href="https://api.whatsapp.com/send/?phone=918310755474&text=Hi+Buzl!+I%27d+like+to+know+more+about+the+Fully+Managed+Local+SEO+Services" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
+              Get Free Consultation↗
+            </a>
+          </article>
+        </div>
+
+        <!-- Full 20-Row Plan Comparison Table (Preserves every single row verbatim without cluttering the cards) -->
+        <div class="matrix-card">
+          <div class="matrix-head-bar">
+            <div>
+              <h3>Full Feature Comparison (All 20 Features)</h3>
+              <p>Compare every capability across Free, Basic, AI Local SEO Pro, and AI Local SEO Elite.</p>
+            </div>
+          </div>
+          <div class="matrix-scroll">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">Feature</th>
+                  <th scope="col">AI Quick Review Collection</th>
+                  <th scope="col">Review Management</th>
+                  <th scope="col" class="col-pro">AI Local SEO Pro</th>
+                  <th scope="col">AI Local SEO Elite</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>GBP performance dashboard</td><td><span class="matrix-yes">✓</span></td><td><span class="matrix-yes">✓</span></td><td class="col-pro"><span class="matrix-yes">✓</span></td><td><span class="matrix-yes">✓</span></td></tr>
+                <tr><td>AI Review Collect Tool</td><td><span class="matrix-yes">✓</span></td><td><span class="matrix-yes">✓</span></td><td class="col-pro"><span class="matrix-yes">✓</span></td><td><span class="matrix-yes">✓</span></td></tr>
+                <tr><td>Manual publish review replies</td><td><span class="matrix-yes">✓</span></td><td><span class="matrix-yes">✓</span></td><td class="col-pro"><span class="matrix-yes">✓</span></td><td><span class="matrix-yes">✓</span></td></tr>
+                <tr><td>Auto-publish review replies</td><td><span class="matrix-no">—</span></td><td><span class="matrix-yes">✓</span></td><td class="col-pro"><span class="matrix-yes">✓</span></td><td><span class="matrix-yes">✓</span></td></tr>
+                <tr><td>Review summary</td><td><span class="matrix-no">—</span></td><td><span class="matrix-yes">✓</span></td><td class="col-pro"><span class="matrix-yes">✓</span></td><td><span class="matrix-yes">✓</span></td></tr>
+                <tr><td>Photos management</td><td><span class="matrix-no">—</span></td><td><span class="matrix-no">—</span></td><td class="col-pro"><span class="matrix-yes">✓</span></td><td><span class="matrix-yes">✓</span></td></tr>
+                <tr><td>4 GBP posts/month</td><td><span class="matrix-no">—</span></td><td><span class="matrix-no">—</span></td><td class="col-pro"><span class="matrix-yes">✓</span></td><td><span class="matrix-yes">✓</span></td></tr>
+                <tr><td>GBP optimisation</td><td><span class="matrix-no">—</span></td><td><span class="matrix-no">—</span></td><td class="col-pro"><span class="matrix-yes">✓</span></td><td><span class="matrix-yes">✓</span></td></tr>
+                <tr><td>Competitor analysis</td><td><span class="matrix-no">—</span></td><td><span class="matrix-no">—</span></td><td class="col-pro"><span class="matrix-yes">✓ <span class="pc-feat-tag inapp">In app</span></span></td><td><span class="matrix-yes">✓ <span class="pc-feat-tag report">Report</span></span></td></tr>
+                <tr><td>Keyword analysis</td><td><span class="matrix-no">—</span></td><td><span class="matrix-no">—</span></td><td class="col-pro"><span class="matrix-yes">✓ <span class="pc-feat-tag inapp">In app</span></span></td><td><span class="matrix-yes">✓ <span class="pc-feat-tag report">Report</span></span></td></tr>
+                <tr><td>Monthly performance stats / Monthly Performance</td><td><span class="matrix-no">—</span></td><td><span class="matrix-no">—</span></td><td class="col-pro"><span class="matrix-yes">✓ <span class="pc-feat-tag inapp">In app</span></span></td><td><span class="matrix-yes">✓ <span class="pc-feat-tag report">Report</span></span></td></tr>
+                <tr><td>Product Management</td><td><span class="matrix-no">—</span></td><td><span class="matrix-no">—</span></td><td class="col-pro"><span class="matrix-no">—</span></td><td><span class="matrix-yes">✓ Product management</span></td></tr>
+                <tr><td>Citations Management / 4 citations creation/month</td><td><span class="matrix-no">—</span></td><td><span class="matrix-no">—</span></td><td class="col-pro"><span class="matrix-no">—</span></td><td><span class="matrix-yes">✓ 4 citations creation/month</span></td></tr>
+                <tr><td>Indexing of Citations</td><td><span class="matrix-no">—</span></td><td><span class="matrix-no">—</span></td><td class="col-pro"><span class="matrix-no">—</span></td><td><span class="matrix-yes">✓</span></td></tr>
+                <tr><td>NAP Consistency Analysis / NAP Consistency</td><td><span class="matrix-no">—</span></td><td><span class="matrix-no">—</span></td><td class="col-pro"><span class="matrix-no">—</span></td><td><span class="matrix-yes">✓ <span class="pc-feat-tag report">Report</span></span></td></tr>
+                <tr><td>Blog Posts Management / 1 blog post on Medium</td><td><span class="matrix-no">—</span></td><td><span class="matrix-no">—</span></td><td class="col-pro"><span class="matrix-no">—</span></td><td><span class="matrix-yes">✓ 1 blog post on Medium</span></td></tr>
+                <tr><td>Handling GBP Verification Issues</td><td><span class="matrix-no">—</span></td><td><span class="matrix-no">—</span></td><td class="col-pro"><span class="matrix-no">—</span></td><td><span class="matrix-yes">✓</span></td></tr>
+                <tr><td>Handling GBP Post Rejections</td><td><span class="matrix-no">—</span></td><td><span class="matrix-no">—</span></td><td class="col-pro"><span class="matrix-no">—</span></td><td><span class="matrix-yes">✓</span></td></tr>
+                <tr><td>Handling GBP Suspensions</td><td><span class="matrix-no">—</span></td><td><span class="matrix-no">—</span></td><td class="col-pro"><span class="matrix-no">—</span></td><td><span class="matrix-yes">✓</span></td></tr>
+                <tr><td>Group Based WhatsApp Support 9 AM–9 PM</td><td><span class="matrix-no">—</span></td><td><span class="matrix-no">—</span></td><td class="col-pro"><span class="matrix-no">—</span></td><td><span class="matrix-yes">✓</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. MANAGED SERVICES
+         =================================================================== -->
+    <section id="managed-services" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow-pill">Fully Managed Services For You</span>
+          <h2>Want us to run it all for you?</h2>
+          <p>Beyond the app, Buzl offers fully managed marketing for local and service brands — handled end to end by our team.</p>
+        </div>
+
+        <div class="cards-3-grid reveal">
+          <a href="./fully-managed-local-seo-plan/" class="service-card">
+            <div class="icon-tile" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            </div>
+            <h3>Fully Managed Local SEO</h3>
+            <p>₹8,400 + GST / 3 months. We run your entire Google presence. Full details on contact.</p>
+            <span class="card-link">View details →</span>
+          </a>
+
+          <a href="https://websiteservices.gobuzl.com/" target="_blank" rel="noopener noreferrer" class="service-card">
+            <div class="icon-tile" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3>Websites for service brands</h3>
+            <p>Fast, mobile-friendly sites built to rank and convert.</p>
+            <span class="card-link">View details →</span>
+          </a>
+
+          <a href="./google-ads/" class="service-card">
+            <div class="icon-tile" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <h3>Google Ads</h3>
+            <p>Targeted campaigns that bring ready-to-buy local customers.</p>
+            <span class="card-link">View details →</span>
+          </a>
+
+          <a href="https://api.whatsapp.com/send/?phone=918310755474&text=Hi+Buzl!+I%27d+like+to+know+more+about+your+Fully+Managed+Meta+Ads+services" target="_blank" rel="noopener noreferrer" class="service-card">
+            <div class="icon-tile" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            </div>
+            <h3>Meta Ads</h3>
+            <p>Facebook &amp; Instagram campaigns to grow reach and leads.</p>
+            <span class="card-link">Contact Buzl →</span>
+          </a>
+
+          <a href="https://api.whatsapp.com/send/?phone=918310755474&text=Hi+Buzl!+I%27d+like+to+know+more+about+your+E-commerce+website+services" target="_blank" rel="noopener noreferrer" class="service-card">
+            <div class="icon-tile" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </div>
+            <h3>E-commerce websites</h3>
+            <p>Online stores built to sell.</p>
+            <span class="card-link">Contact Buzl →</span>
+          </a>
+
+          <a href="./social-media-visibility-plan/" class="service-card">
+            <div class="icon-tile" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Social Media Posts</h3>
+            <p>Automatic Content Creation in your Brand Theme and Brand Tone.</p>
+            <span class="card-link">View details →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         9. TESTIMONIALS
+         =================================================================== -->
+    <section id="testimonials" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow-pill">What Our Customers Say</span>
+          <h2>Real Results, Real Businesses</h2>
+        </div>
+
+        <div class="cards-3-grid reveal">
+          <article class="testimonial-card">
+            <div class="stars-row" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-quote">"So glad I chose this team for my clothing store! They made a great website, helped more local people find us through SEO, and their digital marketing is really working. Plus, their support team is super helpful whenever I need anything. Totally worth it!!!"</p>
+            <div class="testimonial-author">
+              <div class="avatar-circle">PP</div>
+              <div>
+                <div class="author-name">Pradheepa Pradee</div>
+                <div class="author-role">Owner, Janvi Aika Clothing Store</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="stars-row" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-quote">"Best social media digital marketing team, very helpful — they understand what the client needs. They did a website and landing page of very high quality. Very good for Google Ads, fast customer service with proper solutions. Highly recommend for all who want to take their business to another level!"</p>
+            <div class="testimonial-author">
+              <div class="avatar-circle">GV</div>
+              <div>
+                <div class="author-name">Gunjan Verma</div>
+                <div class="author-role">Owner, Olvir Salon</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="stars-row" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-quote">"Just perfect. Have not spent a single penny on marketing on Google and already getting organic leads. Used GBP, Local, and Website SEO services from them and that was it. Very active and well informed team. Thanks 🙏"</p>
+            <div class="testimonial-author">
+              <div class="avatar-circle">KD</div>
+              <div>
+                <div class="author-name">Koyeli Dey</div>
+                <div class="author-role">Owner, Healthy Pots</div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="reviews-cta-wrap reveal">
+          <a href="https://search.google.com/local/reviews?placeid=ChIJK6_papbChmgRCAqryUDNfYU" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            Read More Google Reviews ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         10. FOR AGENCIES
+         =================================================================== -->
+    <section id="agency" class="section agency-section">
+      <div class="container agency-layout">
+        <div class="agency-copy reveal">
+          <span class="eyebrow">Buzl for Agencies</span>
+          <h2>Run SEO + GEO Agency for Local Businesses — Without Being an SEO Expert</h2>
+          <p>Whether you're a social media manager, a freelance consultant, or a small digital marketing firm — Buzl lets you offer local SEO services to your clients using the same AI agent, managed from one white-label dashboard.</p>
+
+          <ul class="agency-points">
+            <li>
+              <span class="agency-emoji-tile">🗂️</span>
+              <div>
+                <strong>Multi-Client Management</strong>
+                <span>All clients, one dashboard. Manage every GBP from one place.</span>
+              </div>
+            </li>
+            <li>
+              <span class="agency-emoji-tile">📊</span>
+              <div>
+                <strong>Proposal Generation</strong>
+                <span>Convert leads with ranking data and keyword insights.</span>
+              </div>
+            </li>
+            <li>
+              <span class="agency-emoji-tile">🏷️</span>
+              <div>
+                <strong>White-Label Reports</strong>
+                <span>Your brand, Buzl's engine. Reports your clients trust.</span>
+              </div>
+            </li>
+            <li>
+              <span class="agency-emoji-tile">📍</span>
+              <div>
+                <strong>Multi-Location Support</strong>
+                <span>Manage multiple locations per client with ease.</span>
+              </div>
+            </li>
+          </ul>
+
+          <a href="https://api.whatsapp.com/send/?phone=918310755474&text=Hi+Buzl!+I%27m+interested+in+the+Agency+plan.+Can+you+share+more+details?" target="_blank" rel="noopener noreferrer" class="btn btn-white">
+            Contact Buzl for Agency Pricing ↗
+          </a>
+          <p class="agency-note">Customised pricing plans based on your agency's requirements.</p>
+        </div>
+
+        <div class="agency-card reveal">
+          <span class="eyebrow">Agency Dashboard</span>
+          <h3>All Your Clients. One Intelligent Dashboard.</h3>
+          <p>Powered by Buzl's AI — branded as yours.</p>
+          <ul class="agency-card-list">
+            <li><span>✅</span><span>Multi-Client Management — All clients, one dashboard</span></li>
+            <li><span>✅</span><span>Proposal Generation — Convert leads with ranking data</span></li>
+            <li><span>✅</span><span>White-Label Reports — Your brand, Buzl's engine</span></li>
+            <li><span>✅</span><span>Multi-Location Support — Multiple locations per client</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         11. APP DOWNLOAD
+         =================================================================== -->
+    <section class="section app-download">
+      <div class="container app-layout">
+        <div class="app-copy reveal">
+          <span class="eyebrow eyebrow-pill">Available Now</span>
+          <h2>Manage Your Google Presence for all your locations from single App</h2>
+          <p>Download the Buzl app and get your AI agent working in minutes.</p>
+          <div class="app-buttons">
+            <a href="https://play.google.com/store/apps/details?id=com.gobuzl.localseo" target="_blank" rel="noopener noreferrer" class="app-btn" aria-label="Download Buzl on Android">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="#004AAD" aria-hidden="true"><path d="M3 20.5v-17c0-.83.67-1.5 1.5-1.5.31 0 .61.1.86.28l14.1 8.5c.69.42.91 1.32.49 2.01-.12.2-.29.37-.49.49l-14.1 8.5c-.69.42-1.59.2-2.01-.49-.18-.29-.25-.63-.25-.79z"/></svg>
+              <span class="app-btn-meta">
+                <small>Download on</small>
+                <strong>Android</strong>
+              </span>
+            </a>
+
+            <button type="button" class="app-btn app-btn-ghost js-appstore-trigger">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.83 1.14-1.99 1.01-3.15-.98.04-2.17.65-2.87 1.48-.62.72-1.17 1.9-1.02 3.03 1.1.08 2.2-.53 2.88-1.36z"/></svg>
+              <span class="app-btn-meta">
+                <small>Available on the</small>
+                <strong>App Store</strong>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <div class="app-steps reveal">
+          <div class="app-step-tile">
+            <span class="app-step-icon">📲</span>
+            <div>
+              <strong>Sign up with your phone number</strong>
+              <span>No passwords. Link your Google Business Profile in seconds.</span>
+            </div>
+          </div>
+          <div class="app-step-tile">
+            <span class="app-step-icon">💬</span>
+            <div>
+              <strong>AI onboarding via WhatsApp</strong>
+              <span>Buzl's agent asks the right questions to build your profile perfectly.</span>
+            </div>
+          </div>
+          <div class="app-step-tile">
+            <span class="app-step-icon">🤖</span>
+            <div>
+              <strong>AI takes over from here</strong>
+              <span>Reviews, posts, keywords, rankings — all automated.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         12. FAQ SECTION (All 9 Q&As Verbatim)
+         =================================================================== -->
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow-pill">Got Questions?</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-grid reveal">
+          <div class="faq-col">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>What is Buzl?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  Buzl is an AI-powered Google Business Profile automation tool that helps local businesses get more reviews, rank higher on Google, and manage their entire local SEO — all from one dashboard. No SEO expertise needed.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>What happens after the 7-day free trial?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  After your 7-day free trial of the AI Local SEO Automated Tool, you can choose to continue with any paid plan — either the Review Management Tool at ₹ 299 / 3 months + GST or the AI Local SEO Automated Tool at ₹ 4,500 / 3 months + GST or ₹ 10,000 / year + GST. No automatic charges during the trial.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>What is the difference between Local SEO and AI SEO?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  Local SEO focuses on ranking your business on Google Search and Google Maps so nearby customers can find you. AI SEO refers to getting your business recommended by AI tools like ChatGPT, Gemini, and Perplexity when users ask for local recommendations. The good news: the tasks are almost identical. AI tools pull business data directly from Google Business Profiles. So when Buzl optimises your GBP — with rich reviews, frequent posts, consistent NAP data, and keyword-rich content — you rank higher on Google AND get discovered through AI search, all from the same effort.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Is Buzl connected to my Google Business Profile directly?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  Yes. During setup, you link your Google Business Profile to Buzl. From that point, Buzl can read your profile data, publish review replies, post content, and track your performance — all automatically.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Can I manage multiple locations?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  Yes. If you have multiple business locations, you can manage them all from one Buzl dashboard. For businesses with chains or more than 5 locations, contact Buzl directly — we'll put together a customised pricing plan that works best for you.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-col">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>How does the AI collect reviews from my customers?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  Buzl provides you with an AI Review Collect Tool — a link or QR code you can share with your customers. When they tap it, they choose their experience and Buzl generates a personalised review for them to post. More reviews, zero effort.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Are the prices inclusive of GST?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  No. All prices shown are exclusive of GST. GST will be added at checkout as applicable.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Do I need to know SEO to use Buzl?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  Not at all. Buzl's AI agent handles everything — from keyword research to posting content on your Google profile. You just sign up, link your profile, and Buzl gets to work.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Is there a contract or lock-in period?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  No lock-in. Quarterly plans can be cancelled anytime. The yearly plan is billed annually and is non-refundable after activation.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         13. BLOG & RESOURCES
+         =================================================================== -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="section-head reveal" style="margin-bottom: 36px;">
+          <span class="eyebrow eyebrow-pill">Learn &amp; Grow</span>
+          <h2>Blogs &amp; Resources</h2>
+          <p>Stay ahead with local SEO tips, GBP strategies, and AI marketing insights from the Buzl team.</p>
+        </div>
+
+        <div class="blog-grid reveal">
+          <a href="./blog/" class="blog-link-card">
+            <span class="blog-card-emoji">📝</span>
+            <div class="blog-card-text">
+              <strong>Buzl Blog</strong>
+              <span>Local SEO tips &amp; strategies</span>
+            </div>
+            <span class="blog-card-arrow">↗</span>
+          </a>
+
+          <a href="./resources/" class="blog-link-card">
+            <span class="blog-card-emoji">📚</span>
+            <div class="blog-card-text">
+              <strong>Resources</strong>
+              <span>Guides, templates &amp; more</span>
+            </div>
+            <span class="blog-card-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       14. FOOTER
+       ===================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo" aria-label="Buzl home">
+            <svg class="brand-lockup" viewBox="0 0 92 38" fill="none" aria-hidden="true">
+              <circle cx="19" cy="19" r="18" fill="#004AAD"/>
+              <path d="M 28.7 29.8 A 14.5 14.5 0 1 0 24.2 32.5 C 24.4 27.0 22.8 23.2 18.8 23.2" stroke="#FFFFFF" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M 6.5 25.5 C 9.4 20.6 15.6 20.8 17.3 25.2 C 18.0 27.0 18.0 28.7 17.1 29.2 C 15.6 29.9 13.4 29.1 13.6 27.0 C 13.8 25.6 14.7 24.6 15.8 24.1" stroke="#FFFFFF" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M 21.6 23.6 C 24.2 20.8 29.0 21.2 31.3 25.6" stroke="#FFFFFF" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="12.3" cy="17.5" r="2.1" stroke="#FFFFFF" stroke-width="1.45"/>
+              <circle cx="19.0" cy="19.1" r="1.95" stroke="#FFFFFF" stroke-width="1.45"/>
+              <circle cx="25.7" cy="17.5" r="2.1" stroke="#FFFFFF" stroke-width="1.45"/>
+              <path d="M 41.2 9.0 V 29.0" stroke="currentColor" stroke-width="2.15" stroke-linecap="butt"/>
+              <circle cx="46.9" cy="22.4" r="5.5" stroke="currentColor" stroke-width="2.1"/>
+              <path d="M 56.6 15.8 V 22.4 A 5.5 5.5 0 0 0 67.6 22.4 V 15.8 M 67.6 22.4 V 29.0" stroke="currentColor" stroke-width="2.15" stroke-linecap="butt"/>
+              <path d="M 71.4 16.9 H 81.2 L 71.8 27.9 H 81.6" stroke="currentColor" stroke-width="2.15" stroke-linecap="butt" stroke-linejoin="miter"/>
+              <path d="M 85.0 9.0 V 25.1 Q 85.0 27.9 87.8 27.9 H 91.0" stroke="currentColor" stroke-width="2.15" stroke-linecap="butt"/>
+            </svg>
+          </a>
+          <p class="footer-tagline">Automate Your Google Presence with AI. Built for local businesses that want to grow without the complexity of SEO.</p>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/gobuzl/" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Buzl on Facebook">f</a>
+            <a href="https://www.instagram.com/gobuzl/" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Buzl on Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://x.com/BuzlDigital" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Buzl on X / Twitter">𝕏</a>
+            <a href="https://www.youtube.com/@Buzl_Digital" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Buzl on YouTube">▶</a>
+            <a href="https://www.linkedin.com/company/buzl" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Buzl on LinkedIn">in</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#how">How It Works</a></li>
+            <li><a href="#agency">For Agencies</a></li>
+            <li><a href="https://websiteservices.gobuzl.com/" target="_blank" rel="noopener noreferrer">Website Services</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="./blog/">Blog ↗</a></li>
+            <li><a href="./resources/">Resources ↗</a></li>
+            <li><a href="./locations/chennai/">Chennai Services</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#who">Who Uses Buzl</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+918310755474">+91 83107 55474</a></li>
+            <li><a href="mailto:info@gobuzl.com">info@gobuzl.com</a></li>
+            <li class="footer-address">4th Floor, Upstart Coworking Space, Balaraj's Arcade, Opposite BRIGADE COSMOPOLIS, Whitefield, Bengaluru, Karnataka 560066</li>
+            <li>
+              <a href="https://api.whatsapp.com/send/?phone=918310755474&text=Hi+Buzl!" target="_blank" rel="noopener noreferrer" class="footer-wa-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m5.8 14.08c-.25.7-1.45 1.33-2 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.72-.64-3.02-1.31-4.99-4.35-5.14-4.55-.15-.2-1.23-1.63-1.23-3.11 0-1.48.77-2.21 1.05-2.51.28-.3.61-.38.81-.38.2 0 .4 0 .58.01.19.01.44-.07.69.53.25.61.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.18.3.78 1.28 1.67 2.08 1.15 1.02 2.12 1.34 2.42 1.49.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.84 2.07.99.3.15.5.23.58.35.08.13.08.73-.17 1.43Z"/></svg>
+                WhatsApp Us
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Buzl Digital Solutions LLP. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="./contactus/" target="_blank" rel="noopener noreferrer">Contact Us</a>
+          <a href="./privacy-policy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+          <a href="./terms-and-conditions/" target="_blank" rel="noopener noreferrer">Terms of Service</a>
+          <a href="./refund-and-cancellation-policy/" target="_blank" rel="noopener noreferrer">Refund Policy</a>
+          <a href="./account-deletion/" target="_blank" rel="noopener noreferrer">Account Deletion</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top & WhatsApp -->
+  <div class="floating-stack">
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+      <svg class="btt-ring" viewBox="0 0 42 42" aria-hidden="true">
+        <circle class="btt-ring-bg" cx="21" cy="21" r="19"/>
+        <circle class="btt-ring-progress" id="btt-ring-progress" cx="21" cy="21" r="19"/>
+      </svg>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+    <a href="https://api.whatsapp.com/send/?phone=918310755474&text=Hi+Buzl!+I+have+a+question" target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat with Buzl on WhatsApp">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m5.8 14.08c-.25.7-1.45 1.33-2 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.72-.64-3.02-1.31-4.99-4.35-5.14-4.55-.15-.2-1.23-1.63-1.23-3.11 0-1.48.77-2.21 1.05-2.51.28-.3.61-.38.81-.38.2 0 .4 0 .58.01.19.01.44-.07.69.53.25.61.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.18.3.78 1.28 1.67 2.08 1.15 1.02 2.12 1.34 2.42 1.49.3.15.48.13.65-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.84 2.07.99.3.15.5.23.58.35.08.13.08.73-.17 1.43Z"/></svg>
+    </a>
+  </div>
+
+  <!-- App Store Modal -->
+  <div class="modal-backdrop" id="appstore-modal" role="dialog" aria-modal="true" aria-labelledby="appstore-modal-title">
+    <div class="modal-box">
+      <h3 id="appstore-modal-title">Buzl for iOS App Store</h3>
+      <p>The Buzl iOS app is on the way. You can start your 7-day free trial right now on Android or message us on WhatsApp for onboarding assistance.</p>
+      <div class="modal-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.gobuzl.localseo" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download on Android</a>
+        <a href="https://api.whatsapp.com/send/?phone=918310755474&text=Hi+Buzl!+Please+notify+me+when+the+iOS+App+launches" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Notify via WhatsApp</a>
+        <button type="button" class="btn btn-outline" id="close-appstore-modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
