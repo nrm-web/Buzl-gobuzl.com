@@ -2490,6 +2490,43 @@ body.page-chennai .faq-item.open .faq-a {
   padding: 0 24px 20px;
 }
 
+body.page-chennai .faq-icon {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--cobalt-50);
+  color: var(--cobalt-600);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0;
+  line-height: 0;
+  flex-shrink: 0;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+body.page-chennai .faq-icon::before,
+body.page-chennai .faq-icon::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  background: currentColor;
+  border-radius: 2px;
+  transform: translate(-50%, -50%);
+}
+
+body.page-chennai .faq-icon::before {
+  width: 12px;
+  height: 2px;
+}
+
+body.page-chennai .faq-icon::after {
+  width: 2px;
+  height: 12px;
+}
+
 body.page-chennai .faq-item.open .faq-icon {
   transform: rotate(45deg);
   background: var(--cobalt-600);
